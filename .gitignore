@@ -1,0 +1,8 @@
+# Code-only repository: opt in source files, never registry exports or reports.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/explore_expansion.py
+!/paper/
+!/paper/analyze.py
